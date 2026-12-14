@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="img/webp"
+      size="32x32"
+      href="images/Coffee Logo.webp"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Heek's Cafe' Good Coffee, Great Moment</title>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-cream: #dcbc8d --color-brown: #a96f3f;
+      }
+      * {
+        font-family: "Cormorant Garamond", serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+      }
+      h1,
+      h2 {
+        font-family: "Young Serif", serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-cream min-h-screen grid place-items-center text-brown">
+      <div
+        class="bg-cream max-w-3xl w-full m-auto px-4 py-8 rounded-lg flex flex-col gap-6"
+      >
+        <div class="bg-cream rounded-2xl p-6 md:p-8 border border-cream">
+          <div class="flex justify-between items-center">
+            <div class="flex justify-between items-center gap-3">
+              <img
+                src="images/Coffee Logo.webp"
+                alt="Heek's Cafe Logo"
+                class="w-30 h-30 rounded-full object-cover"
+              />
+              <p class="text-4xl font-bold tracking-wide">Heek's Cafe</p>
+            </div>
+            <div class="flex gap-7 text-base font-medium">
+              <a href="#menu" class="hover:underline">Menu</a>
+              <a href="#about" class="hover:underline">About</a>
+            </div>
+          </div>
+          <div class="pt-6 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+            <div>
+              <p class="text-lg text-brown">Welcome to Our Cafe</p>
+              <h1 class="text-3xl md:text-4xl">Good Coffee, Great Moments</h1>
+              <p class="text-base mt-3 leading-normal">
+                Enjoy freshly brewed coffee and homemade cakes in a warm,
+                peaceful space.
+              </p>
+            </div>
+            <div>
+              <img
+                src="images/1-Coffee Shop.jpg"
+                alt="img"
+                class="w-full h-56 object-cover rounded-xl"
+              />
+            </div>
+          </div>
+        </div>
+        <div id="menu" class="bg-white rounded-2xl p-6 border border-cream">
+          <h2 class="text-2xl md:text-3xl text-center text-brown">Our Menu</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="bg-cream rounded-xl p-4">
+              <img
+                src="images/2-Cappuccino.jpg"
+                alt="cappuccino"
+                class="w-full h-40 object-cover rounded-lg"
+              />
+              <div
+                class="flex justify-between items-center text-lg font-bold text-brown"
+              >
+                <h3>Cappuccino</h3>
+                <p class="text-brown">$10</p>
+              </div>
+            </div>
+            <div class="bg-cream rounded-xl p-4">
+              <img
+                src="images/6-Latte.jpg"
+                alt="latte"
+                class="w-full h-40 object-cover rounded-lg"
+              />
+              <div
+                class="flex justify-between items-center text-lg font-bold text-brown"
+              >
+                <h3>Latte</h3>
+                <p class="text-brown">$11</p>
+              </div>
+            </div>
+            <div class="bg-cream rounded-xl p-4">
+              <img
+                src="images/3-Slice Cake.jpg"
+                alt="cake"
+                class="w-full h-40 object-cover rounded-lg"
+              />
+              <div
+                class="flex justify-between items-center text-lg font-bold text-brown"
+              >
+                <h3>Chocolate Cake</h3>
+                <p class="text-brown">$14</p>
+              </div>
+            </div>
+            <div class="bg-cream rounded-xl p-4">
+              <img
+                src="images/5-Strawberry Cake.jpg"
+                alt="strawberrycake"
+                class="w-full h-40 object-cover rounded-lg"
+              />
+              <div
+                class="flex justify-between items-center text-lg font-bold text-brown"
+              >
+                <h3>Strawberry Cake</h3>
+                <p class="text-brown">$5</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          id="about"
+          class="bg-cream rounded-2xl p-6 border border-brown grid grid-cols-1 md:grid-cols-2 gap-6 items-center"
+        >
+          <img
+            src="images/4-Cozy Atmosphere.jpg"
+            alt="cozy"
+            class="w-full h-48 object-cover rounded-xl"
+          />
+          <div>
+            <h2 class="text-2xl text-brown">About</h2>
+            <p class="text-sm mt-4 font-bold text-brown">
+              Address - No.123 Abc road.
+            </p>
+            <p class="text-sm mt-4 font-bold text-brown">Phone - 01 234 5678</p>
+            <p class="text-sm mt-4 font-bold text-brown">
+              Open Daily: 8:00-19:00
+            </p>
+            <p class="text-xs mt-3">2026 Heek's Cafe</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
